@@ -1,0 +1,331 @@
+# waves.csv — generated from exported Inspector data + extended to wave 25
+# wave,paths,enemy_type,tier,count,spawn_delay,group_delay
+# enemy_type keys: enemy=circle, enemyfast=triangle, enemybig=square
+# paths: 0-7 counterclockwise. 0=right, 3=bottom-left, 6=top-left, 7=below-0
+wave,paths,enemy_type,tier,count,spawn_delay,group_delay
+
+# WAVE 0 — tutorial, single path, slow circles
+0,0,enemy,0,12,1.50,0.00
+
+# WAVE 1 — more circles, tighter spacing
+1,0,enemy,0,36,0.70,0.00
+
+# WAVE 2 — burst pattern: 5 fast then 1 slow, repeat x10
+2,0,enemy,0,5,0.10,0.00
+2,0,enemy,0,1,1.50,0.50
+2,0,enemy,0,5,0.10,2.00
+2,0,enemy,0,1,1.50,2.50
+2,0,enemy,0,5,0.10,4.00
+2,0,enemy,0,1,1.50,4.50
+2,0,enemy,0,5,0.10,6.00
+2,0,enemy,0,1,1.50,6.50
+2,0,enemy,0,5,0.10,8.00
+2,0,enemy,0,1,1.50,8.50
+2,0,enemy,0,5,0.10,10.00
+2,0,enemy,0,1,1.50,10.50
+2,0,enemy,0,5,0.10,12.00
+2,0,enemy,0,1,1.50,12.50
+2,0,enemy,0,5,0.10,14.00
+2,0,enemy,0,1,1.50,14.50
+2,0,enemy,0,5,0.10,16.00
+2,0,enemy,0,1,1.50,16.50
+2,0,enemy,0,5,0.10,18.00
+2,0,enemy,0,1,1.50,18.50
+
+# WAVE 3 — first triangles, escalating speed: slow -> medium -> fast rush
+3,0,enemyfast,0,5,1.00,0.00
+3,0,enemyfast,0,5,0.50,5.00
+3,0,enemyfast,0,54,0.10,7.50
+
+# WAVE 4 — circles and triangles interleaved on same path, then tier1 circles to close
+4,0,enemyfast,0,32,0.40,0.00
+4,0,enemy,0,32,0.40,0.00
+4,0,enemy,1,12,0.40,12.80
+
+# WAVE 5 — first dual path: circles on p0, triangles on p3
+5,0,enemy,1,40,0.50,0.00
+5,3,enemyfast,0,40,0.50,0.00
+5,0,enemy,1,5,0.50,20.00
+5,3,enemyfast,1,5,0.50,20.00
+
+# WAVE 6 — dual path with tier mix (tier0 + tier1 circles on each)
+6,0,enemy,1,50,0.40,0.00
+6,0,enemy,0,50,0.40,0.00
+6,3,enemy,1,50,0.40,0.00
+6,3,enemy,0,50,0.40,0.00
+
+# WAVE 7 — dual path: circles + triangles simultaneously
+7,0,enemy,0,60,0.33,0.00
+7,0,enemyfast,1,60,0.33,0.00
+7,3,enemy,0,60,0.33,0.00
+7,3,enemyfast,1,60,0.33,0.00
+
+# WAVE 8 — dense circles with big enemy interrupts on p0+p3
+8,0,enemy,1,90,0.10,0.00
+8,3,enemy,1,90,0.10,0.00
+8,0,enemybig,0,1,0.10,1.00
+8,3,enemybig,0,1,0.10,1.00
+8,0,enemybig,0,1,0.10,9.00
+8,3,enemybig,0,1,0.10,9.00
+
+# WAVE 9 — circle flood on p0, slow big enemy drops on p3
+9,0,enemy,1,249,0.10,0.00
+9,3,enemybig,0,1,0.10,0.00
+9,3,enemybig,0,1,0.10,7.50
+9,3,enemybig,0,1,0.10,15.00
+
+# WAVE 10 — boss-style: slow big parade on 3 paths
+10,0,enemybig,0,4,5.00,0.00
+10,3,enemybig,0,4,5.00,0.00
+10,6,enemybig,0,4,5.00,0.00
+
+# === WAVES 11-25 ===
+
+# WAVE 11 — tier2 circles, 3 paths, triangles mixed in
+11,0,enemy,2,30,0.30,0.00
+11,3,enemy,2,30,0.30,0.00
+11,0,enemyfast,1,20,0.30,0.00
+11,3,enemyfast,1,20,0.30,0.00
+11,6,enemy,1,40,0.30,5.00
+
+# WAVE 12 — tier1 big enemies introduced alongside circles/triangles
+12,0,enemy,2,40,0.25,0.00
+12,3,enemyfast,1,40,0.25,0.00
+12,6,enemy,2,40,0.25,0.00
+12,0,enemybig,1,3,3.00,0.00
+12,3,enemybig,1,3,3.00,0.00
+
+# WAVE 13 — four paths for the first time
+13,0,enemy,2,35,0.25,0.00
+13,3,enemyfast,2,35,0.25,0.00
+13,6,enemy,2,35,0.25,0.00
+13,1,enemyfast,1,35,0.25,0.00
+13,0,enemybig,1,4,2.50,2.00
+13,6,enemybig,1,4,2.50,2.00
+
+# WAVE 14 — burst pattern returns upgraded: 4 paths, big interrupts between bursts
+14,0,enemyfast,2,8,0.10,0.00
+14,3,enemyfast,2,8,0.10,0.00
+14,6,enemy,2,8,0.10,0.00
+14,1,enemy,2,8,0.10,0.00
+14,0,enemybig,1,1,1.50,0.90
+14,3,enemybig,1,1,1.50,0.90
+14,0,enemyfast,2,8,0.10,3.00
+14,3,enemyfast,2,8,0.10,3.00
+14,6,enemy,2,8,0.10,3.00
+14,1,enemy,2,8,0.10,3.00
+14,0,enemybig,1,1,1.50,3.90
+14,3,enemybig,1,1,1.50,3.90
+14,0,enemyfast,2,8,0.10,6.00
+14,3,enemyfast,2,8,0.10,6.00
+14,6,enemy,2,8,0.10,6.00
+14,1,enemy,2,8,0.10,6.00
+14,0,enemybig,1,1,1.50,6.90
+14,3,enemybig,1,1,1.50,6.90
+14,0,enemyfast,2,8,0.10,9.00
+14,3,enemyfast,2,8,0.10,9.00
+14,6,enemy,2,8,0.10,9.00
+14,1,enemy,2,8,0.10,9.00
+14,0,enemybig,1,1,1.50,9.90
+14,3,enemybig,1,1,1.50,9.90
+14,0,enemyfast,2,8,0.10,12.00
+14,3,enemyfast,2,8,0.10,12.00
+14,6,enemy,2,8,0.10,12.00
+14,1,enemy,2,8,0.10,12.00
+14,0,enemybig,1,1,1.50,12.90
+14,3,enemybig,1,1,1.50,12.90
+14,0,enemyfast,2,8,0.10,15.00
+14,3,enemyfast,2,8,0.10,15.00
+14,6,enemy,2,8,0.10,15.00
+14,1,enemy,2,8,0.10,15.00
+14,0,enemybig,1,1,1.50,15.90
+14,3,enemybig,1,1,1.50,15.90
+
+# WAVE 15 — mid-game checkpoint: all 3 enemy types prominent on 4 paths
+15,0,enemy,3,50,0.20,0.00
+15,3,enemy,3,50,0.20,0.00
+15,6,enemyfast,2,50,0.20,0.00
+15,1,enemyfast,2,50,0.20,0.00
+15,0,enemybig,2,5,2.00,0.00
+15,3,enemybig,2,5,2.00,0.00
+15,6,enemybig,2,5,2.00,0.00
+
+# WAVE 16 — triangle pressure: 4-path triangle flood + big support
+16,0,enemyfast,3,60,0.18,0.00
+16,3,enemyfast,3,60,0.18,0.00
+16,6,enemyfast,3,60,0.18,0.00
+16,1,enemyfast,3,60,0.18,0.00
+16,0,enemybig,2,6,1.80,3.00
+16,3,enemy,3,30,0.20,5.00
+
+# WAVE 17 — big enemy heavy: 4-path big parade with circle + triangle backdrop
+17,0,enemybig,2,8,2.00,0.00
+17,3,enemybig,2,8,2.00,0.00
+17,6,enemybig,2,8,2.00,0.00
+17,1,enemybig,2,8,2.00,0.00
+17,0,enemy,3,80,0.18,0.00
+17,3,enemy,3,80,0.18,0.00
+17,6,enemyfast,3,40,0.18,4.00
+
+# WAVE 18 — tier4 debut: 5 paths, mixed types
+18,0,enemy,4,50,0.18,0.00
+18,3,enemy,4,50,0.18,0.00
+18,6,enemyfast,3,60,0.15,0.00
+18,1,enemyfast,3,60,0.15,0.00
+18,0,enemybig,3,6,1.50,0.00
+18,3,enemybig,3,6,1.50,0.00
+18,7,enemy,4,40,0.15,5.00
+
+# WAVE 19 — five paths, all types, big volume
+19,0,enemy,4,50,0.15,0.00
+19,3,enemyfast,4,50,0.15,0.00
+19,6,enemy,4,50,0.15,0.00
+19,1,enemyfast,3,50,0.15,0.00
+19,7,enemy,4,50,0.15,0.00
+19,0,enemybig,3,8,1.50,1.00
+19,3,enemybig,3,8,1.50,1.00
+19,6,enemybig,3,8,1.50,1.00
+
+# WAVE 20 — late game begins: 5-path repeating burst + big interrupts
+20,0,enemyfast,4,10,0.12,0.00
+20,3,enemyfast,4,10,0.12,0.00
+20,6,enemy,4,10,0.12,0.00
+20,1,enemy,4,10,0.12,0.00
+20,7,enemy,4,10,0.12,0.00
+20,0,enemybig,3,2,1.20,1.20
+20,3,enemybig,3,2,1.20,1.20
+20,6,enemybig,3,2,1.20,1.20
+20,0,enemyfast,4,10,0.12,4.00
+20,3,enemyfast,4,10,0.12,4.00
+20,6,enemy,4,10,0.12,4.00
+20,1,enemy,4,10,0.12,4.00
+20,7,enemy,4,10,0.12,4.00
+20,0,enemybig,3,2,1.20,5.20
+20,3,enemybig,3,2,1.20,5.20
+20,6,enemybig,3,2,1.20,5.20
+20,0,enemyfast,4,10,0.12,8.00
+20,3,enemyfast,4,10,0.12,8.00
+20,6,enemy,4,10,0.12,8.00
+20,1,enemy,4,10,0.12,8.00
+20,7,enemy,4,10,0.12,8.00
+20,0,enemybig,3,2,1.20,9.20
+20,3,enemybig,3,2,1.20,9.20
+20,6,enemybig,3,2,1.20,9.20
+20,0,enemyfast,4,10,0.12,12.00
+20,3,enemyfast,4,10,0.12,12.00
+20,6,enemy,4,10,0.12,12.00
+20,1,enemy,4,10,0.12,12.00
+20,7,enemy,4,10,0.12,12.00
+20,0,enemybig,3,2,1.20,13.20
+20,3,enemybig,3,2,1.20,13.20
+20,6,enemybig,3,2,1.20,13.20
+20,0,enemyfast,4,10,0.12,16.00
+20,3,enemyfast,4,10,0.12,16.00
+20,6,enemy,4,10,0.12,16.00
+20,1,enemy,4,10,0.12,16.00
+20,7,enemy,4,10,0.12,16.00
+20,0,enemybig,3,2,1.20,17.20
+20,3,enemybig,3,2,1.20,17.20
+20,6,enemybig,3,2,1.20,17.20
+
+# WAVE 21 — tier5 push: 5 paths, heavy big presence
+21,0,enemy,5,60,0.15,0.00
+21,3,enemy,5,60,0.15,0.00
+21,6,enemyfast,4,60,0.12,0.00
+21,1,enemyfast,4,60,0.12,0.00
+21,7,enemy,5,60,0.15,0.00
+21,0,enemybig,4,8,1.50,0.00
+21,3,enemybig,4,8,1.50,0.00
+21,6,enemybig,4,8,1.50,0.00
+21,1,enemybig,4,8,1.50,0.00
+
+# WAVE 22 — all 8 paths active for the first time
+22,0,enemy,5,40,0.15,0.00
+22,0,enemyfast,4,30,0.12,2.00
+22,1,enemy,5,40,0.15,0.00
+22,1,enemyfast,4,30,0.12,2.00
+22,2,enemy,5,40,0.15,0.00
+22,2,enemyfast,4,30,0.12,2.00
+22,3,enemy,5,40,0.15,0.00
+22,3,enemyfast,4,30,0.12,2.00
+22,4,enemy,5,40,0.15,0.00
+22,4,enemyfast,4,30,0.12,2.00
+22,5,enemy,5,40,0.15,0.00
+22,5,enemyfast,4,30,0.12,2.00
+22,6,enemy,5,40,0.15,0.00
+22,6,enemyfast,4,30,0.12,2.00
+22,7,enemy,5,40,0.15,0.00
+22,7,enemyfast,4,30,0.12,2.00
+22,0,enemybig,4,5,1.50,0.00
+22,3,enemybig,4,5,1.50,0.00
+22,6,enemybig,4,5,1.50,0.00
+22,7,enemybig,4,5,1.50,0.00
+
+# WAVE 23 — tier6, all 8 paths, big on odd paths
+23,0,enemy,6,60,0.13,0.00
+23,3,enemyfast,5,60,0.10,0.00
+23,6,enemy,6,60,0.13,0.00
+23,1,enemyfast,5,60,0.10,0.00
+23,7,enemybig,5,10,1.20,0.00
+23,4,enemy,6,60,0.13,0.00
+23,2,enemyfast,5,60,0.10,0.00
+23,5,enemybig,5,10,1.20,0.00
+23,0,enemybig,5,8,1.20,3.00
+23,3,enemybig,5,8,1.20,3.00
+
+# WAVE 24 — penultimate: all 8 paths, all 3 types, tier6
+24,0,enemy,6,50,0.12,0.00
+24,0,enemyfast,6,50,0.10,1.00
+24,0,enemybig,5,6,1.20,0.00
+24,1,enemy,6,50,0.12,0.00
+24,1,enemyfast,6,50,0.10,1.00
+24,1,enemybig,5,6,1.20,0.00
+24,2,enemy,6,50,0.12,0.00
+24,2,enemyfast,6,50,0.10,1.00
+24,2,enemybig,5,6,1.20,0.00
+24,3,enemy,6,50,0.12,0.00
+24,3,enemyfast,6,50,0.10,1.00
+24,3,enemybig,5,6,1.20,0.00
+24,4,enemy,6,50,0.12,0.00
+24,4,enemyfast,6,50,0.10,1.00
+24,4,enemybig,5,6,1.20,0.00
+24,5,enemy,6,50,0.12,0.00
+24,5,enemyfast,6,50,0.10,1.00
+24,5,enemybig,5,6,1.20,0.00
+24,6,enemy,6,50,0.12,0.00
+24,6,enemyfast,6,50,0.10,1.00
+24,6,enemybig,5,6,1.20,0.00
+24,7,enemy,6,50,0.12,0.00
+24,7,enemyfast,6,50,0.10,1.00
+24,7,enemybig,5,6,1.20,0.00
+
+# WAVE 25 — FINAL: all 8 paths, tier7, maximum pressure
+25,0,enemy,7,60,0.10,0.00
+25,0,enemyfast,7,60,0.08,0.50
+25,0,enemybig,6,8,1.00,0.00
+25,1,enemy,7,60,0.10,0.00
+25,1,enemyfast,7,60,0.08,0.50
+25,1,enemybig,6,8,1.00,0.00
+25,2,enemy,7,60,0.10,0.00
+25,2,enemyfast,7,60,0.08,0.50
+25,2,enemybig,6,8,1.00,0.00
+25,3,enemy,7,60,0.10,0.00
+25,3,enemyfast,7,60,0.08,0.50
+25,3,enemybig,6,8,1.00,0.00
+25,4,enemy,7,60,0.10,0.00
+25,4,enemyfast,7,60,0.08,0.50
+25,4,enemybig,6,8,1.00,0.00
+25,5,enemy,7,60,0.10,0.00
+25,5,enemyfast,7,60,0.08,0.50
+25,5,enemybig,6,8,1.00,0.00
+25,6,enemy,7,60,0.10,0.00
+25,6,enemyfast,7,60,0.08,0.50
+25,6,enemybig,6,8,1.00,0.00
+25,7,enemy,7,60,0.10,0.00
+25,7,enemyfast,7,60,0.08,0.50
+25,7,enemybig,6,8,1.00,0.00
+# Late triangle surge — punishes passive/slow-clear builds
+25,0,enemyfast,7,30,0.06,12.00
+25,3,enemyfast,7,30,0.06,12.00
+25,6,enemyfast,7,30,0.06,12.00
+25,7,enemyfast,7,30,0.06,12.00
